@@ -1,0 +1,6 @@
+__pycache__
+.env
+.venv
+gamegram.db
+static/posts/*
+!static/posts/.gitkeep
